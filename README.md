@@ -18,7 +18,7 @@ AWS Solutions Architecture, Enterprise Communications, Cloud Networking and Agen
 |---|---|
 | [SBC Migration Center](https://greg.voiceandwireless.com/sbc-migration.html) | Oracle-to-AudioCodes SBC migration, configuration mapping, validation and rollback |
 | [VoicePath Discovery](https://greg.voiceandwireless.com/voicepath-discovery.html) | SIP signaling, packet analysis and voice diagnostics |
-| [Amazonia](https://greg.voiceandwireless.com/amazonia.html) | Enterprise agentic AI and Amazon Connect integration |
+| [Amazonia](https://greg.voiceandwireless.com/amazonia.html) | Enterprise agentic AI using Amazon Bedrock and Amazon Nova |
 | [Network Management](https://greg.voiceandwireless.com/network-management.html) | Network diagnostics and infrastructure assessment |
 | [Reference Architecture](https://greg.voiceandwireless.com/master-architecture.html) | Enterprise communications and cloud architecture |
 | [SBC Documentation](https://greg.voiceandwireless.com/sbc-documentation.html) | Session border controller engineering and migration documentation |
